@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Invitation – Birthday & Khatm-ul-Qur’an</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Georgia, serif;
+    background: linear-gradient(to bottom, #0f2027, #203a43, #2c5364);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    background: #fffdf6;
+    width: 380px;
+    padding: 22px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+    animation: fadeIn 1.8s ease;
+}
+
+.animate {
+    animation: slideUp 1.5s ease;
+}
+
+.bismillah {
+    color: #2f855a;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+h1 {
+    color: #1a202c;
+    font-size: 22px;
+}
+
+h2 {
+    color: #2f855a;
+    font-size: 18px;
+}
+
+img {
+    width: 100%;
+    border-radius: 18px;
+    margin: 15px 0;
+    animation: zoomIn 4s ease forwards;
+}
+
+.info p {
+    margin: 6px 0;
+    font-size: 15px;
+}
+
+.info span {
+    font-weight: bold;
+    color: #2f855a;
+}
+
+.dua {
+    margin-top: 15px;
+    font-size: 14px;
+    font-style: italic;
+    color: #4a5568;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.95); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes slideUp {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes zoomIn {
+    from { transform: scale(1); }
+    to { transform: scale(1.05); }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <div class="bismillah animate">
+        ﷽<br>Bismillahir Rahmanir Raheem
+    </div>
+
+    <h1 class="animate">Hamdan Khan's Birthday &</h1>
+    <h2 class="animate">Raeeza Khanum's Khatm-ul-Qur’an</h2>
+
+    <img src="photo1.jpg" alt="Invitation Image">
+
+    <div class="info animate">
+        <p><span>Name:</span> Hamdan Khan & Raeeza Khanum</p>
+        <p><span>Date:</span> 24 December 2025</p>
+        <p><span>Time:</span> Evening 7:00 PM</p>
+        <p><span>Venue:</span> BTM Layout, behind Quba Masjid</p>
+    </div>
+
+    <div class="dua animate">
+        “May Allah accept this Khatm-ul-Qur’an  
+        and bless us all. Ameen.”
+    </div>
+</div>
+
+</body>
+</html>
